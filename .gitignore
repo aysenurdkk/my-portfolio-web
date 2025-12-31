@@ -1,0 +1,88 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+/dist
+/build
+/.vite
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage directory used by tools like istanbul
+/coverage
+
+# Temporary files
+*.tmp
+*.temp
+.tmp
+.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Browser extensions
+*.crx
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+/lib-cov
+
+# Coverage directory used by tools like istanbul
+/cov
+/coverage
+
+# nyc test coverage
+.nyc_output
+
+# Temporary folders
+tmp
+temp
+
+# Compiled JavaScript
+*.js.map
+*.jsx.map
+*.ts.map
+*.tsx.map
+
+# Local environment variables
+.env.local
+.env.*.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local development files
+.cv.pdf
