@@ -1,7 +1,10 @@
+// Tema Context - Açık/koyu tema geçişi için
+
 import { createContext, useContext, useState, useEffect } from 'react'
 
 const TemaContext = createContext()
 
+// Tema context hook'u
 export const TemaKullan = () => {
   const context = useContext(TemaContext)
   if (!context) {
@@ -10,16 +13,17 @@ export const TemaKullan = () => {
   return context
 }
 
+// Tema sağlayıcı bileşeni
 export const TemaProvider = ({ children }) => {
-  const [tema, setTema] = useState('dark')
+  const [tema, setTema] = useState('light')
 
+  // İlk yüklemede localStorage'ı temizle ve açık tema ile başla
   useEffect(() => {
-    const kayitliTema = localStorage.getItem('theme')
-    if (kayitliTema === 'dark' || kayitliTema === 'light') {
-      setTema(kayitliTema)
-    }
+    localStorage.removeItem('theme')
+    document.documentElement.classList.remove('dark')
   }, [])
 
+  // Tema değişince kaydet ve DOM'u güncelle
   useEffect(() => {
     localStorage.setItem('theme', tema)
     if (tema === 'dark') {
@@ -29,6 +33,7 @@ export const TemaProvider = ({ children }) => {
     }
   }, [tema])
 
+  // Tema değiştir
   const temaDegistir = () => {
     setTema(onceki => onceki === 'dark' ? 'light' : 'dark')
   }

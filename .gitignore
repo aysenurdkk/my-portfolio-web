@@ -17,15 +17,8 @@ node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-
-# Coverage directory used by tools like istanbul
-/coverage
-
-# Temporary files
-*.tmp
-*.temp
-.tmp
-.temp
+logs
+*.log
 
 # OS generated files
 .DS_Store
@@ -42,47 +35,3 @@ Thumbs.db
 *.swp
 *.swo
 *~
-
-# Browser extensions
-*.crx
-
-# Logs
-logs
-*.log
-
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
-
-# Coverage directory used by tools like istanbul
-/lib-cov
-
-# Coverage directory used by tools like istanbul
-/cov
-/coverage
-
-# nyc test coverage
-.nyc_output
-
-# Temporary folders
-tmp
-temp
-
-# Compiled JavaScript
-*.js.map
-*.jsx.map
-*.ts.map
-*.tsx.map
-
-# Local environment variables
-.env.local
-.env.*.local
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Local development files
-.cv.pdf

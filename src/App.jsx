@@ -1,3 +1,4 @@
+// tüm uygulamayı katmanlar
 import { BrowserRouter } from 'react-router-dom'
 import './App.css'
 import { TemaProvider } from './context/TemaContext.jsx'

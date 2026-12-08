@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": {
+      "tr": "Chatting Application",
+      "en": "Chatting Application"
+    },
+    "description": {
+      "tr": "Gerçek zamanlı mesajlaşma uygulaması. Kullanıcıların anlık olarak sohbet edebilmesini sağlar.",
+      "en": "Real-time messaging application. Allows users to chat instantly."
+    },
+    "image": "/images/chat.jpg",
+    "technologies": [
+      "Dart",
+      "React",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "category": "Mobil",
+    "githubUrl": "https://github.com/jusiann/Chatting-Application/",
+    "demoUrl": null,
+    "isFeatured": false
+  },
+  {
+    "id": 2,
+    "title": {
+      "tr": "Lezzet Sepeti",
+      "en": "Lezzet Sepeti"
+    },
+    "description": {
+      "tr": "Modern bir yemek sipariş uygulaması. Kullanıcıların favori yemeklerini seçip sipariş verebileceği, sepetlerini yönetebilecekleri ve geçmiş siparişlerini görüntüleyebilecekleri kapsamlı bir e-ticaret platformu.",
+      "en": "A modern food ordering application. A comprehensive e-commerce platform where users can select their favorite meals, place orders, manage their carts, and view their order history."
+    },
+    "image": "/images/anaresim.jpg",
+    "technologies": [
+      "React",
+      "React Router DOM",
+      "Vite"
+    ],
+    "category": "Web",
+    "githubUrl": "https://github.com/aysenurdkk/LezzetSepeti-website",
+    "demoUrl": null,
+    "isFeatured": false
+  },
+  {
+    "id": 3,
+    "title": {
+      "tr": "Tur Rezervasyon Uygulaması",
+      "en": "Tour Reservation Application"
+    },
+    "description": {
+      "tr": "Yurt içi ve yurt dışı turlar için rezervasyon yapabileceğiniz Java Swing tabanlı masaüstü uygulaması. Tarih seçimi, katılımcı bilgileri girişi ve ödeme işlemleri içerir.",
+      "en": "Desktop application built with Java Swing for booking domestic and international tours. Includes date selection, participant information entry, and payment processing."
+    },
+    "image": "/images/tur.jpg",
+    "technologies": [
+      "Java",
+      "Java GUI",
+      "Java Swing",
+      "JCalendar"
+    ],
+    "category": "Mobil",
+    "githubUrl": "https://github.com/aysenurdkk/Tur-Rezervasyon-App",
+    "demoUrl": null,
+    "isFeatured": false
+  },
+  {
+    "id": 5,
+    "title": {
+      "tr": "Gym Management System",
+      "en": "Gym Management System"
+    },
+    "description": {
+      "tr": "Admin, antrenör ve üye panelleri içeren kapsamlı spor salonu yönetim sistemi. Üyelik yönetimi, ders programı ve ödeme takibi özelliklerini içerir.",
+      "en": "Comprehensive gym management system with admin, trainer, and member panels. Features include membership management, class scheduling, and payment tracking."
+    },
+    "image": "/images/gym-pro.jpg",
+    "technologies": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express",
+      "TailwindCSS"
+    ],
+    "category": "Web",
+    "githubUrl": "https://github.com/aysenurdkk/gym-management",
+    "demoUrl": null,
+    "isFeatured": false
+  }
+]
